@@ -12,7 +12,7 @@ Este workflow continúa mi proyecto integrador: parte del **Manager con memoria 
 | Rol | Herramienta | Credencial en n8n | Operaciones que usa el flujo (mínimo privilegio) |
 |---|---|---|---|
 | CRM | HubSpot | HubSpot OAuth2 | `Contact › Search` (lee solo email, nombre, apellido y estado del lead) y `Contact › Create or Update` (escribe solo nombre, apellido, etapa y estado del lead) |
-| Casilla de correo | Gmail | Gmail OAuth2 | `Trigger` (lee solo INBOX, no leídos, sin descargar adjuntos), `Draft › Create` y `Message › Mark as read`. **Ningún nodo envía correos** |
+| Casilla de correo | Gmail | Gmail OAuth2 | `Trigger` (lee solo INBOX, no leídos, sin descargar adjuntos), `Draft › Create` y `Message › Mark as read`. **Ningún nodo le envía correos al cliente (el único envío es el log interno del M3, que va a mi propia casilla)** |
 | Canal del equipo | Slack | Slack OAuth2 | `Message › Post` en un solo canal: `#leads-ventas` |
 
 ## Cómo funciona
