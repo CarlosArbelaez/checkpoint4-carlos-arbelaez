@@ -1,0 +1,11 @@
+﻿First Name,Last Name,Email,Phone Number,Company Name,Job Title,Lifecycle Stage,Lead Status
+Carlos,Prueba,tatingas_7@hotmail.com,+57 300 000 0001,Proyecto CoderHouse,Dueño,lead,NEW
+María,López,maria.lopez@ejemplo.com,+57 300 000 0002,Eventos Sur,Coordinadora de compras,lead,NEW
+Juan,Pérez,juan.perez@ejemplo.com,+57 300 000 0003,Bar La Esquina,Administrador,lead,OPEN
+Laura,Gómez,laura.gomez@ejemplo.com,+57 300 000 0004,Catering Andino,Gerente comercial,lead,NEW
+Andrés,Martínez,andres.martinez@ejemplo.com,+57 300 000 0005,Minimarket El Sol,Propietario,lead,IN_PROGRESS
+Valentina,Ruiz,valentina.ruiz@ejemplo.com,+57 300 000 0006,Hotel Plaza Norte,Jefa de alimentos y bebidas,lead,NEW
+Santiago,Castro,santiago.castro@ejemplo.com,+57 300 000 0007,Distribuidora Costa,Director de compras,lead,OPEN
+Camila,Torres,camila.torres@ejemplo.com,+57 300 000 0008,Restaurante Sabores,Administradora,lead,NEW
+Diego,Ramírez,diego.ramirez@ejemplo.com,+57 300 000 0009,Club Deportivo Andes,Tesorero,lead,ATTEMPTED_TO_CONTACT
+Sofía,Herrera,sofia.herrera@ejemplo.com,+57 300 000 0010,Bodas y Eventos SAS,Organizadora,lead,NEW
